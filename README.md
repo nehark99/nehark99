@@ -34,3 +34,20 @@ Personally, I’d describe myself as someone who knows a little about a lot when
 <li> Cloud computing: Azure, Azure DevOps, AWS, Lambda, ECS, EC2, Firehose, Aurora</li>
 <ul>
 </div>
+
+<div align = "left" width = 50%>
+<h2> Tools & AI </h2>
+<p>
+  <a href="https://github.com" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/features/copilot" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  </a>
+</p>
+<ul>
+<li>The <strong>GitHub icon</strong> features <a href="https://octodex.github.com/">Octocat</a> — a half-octopus, half-cat mascot created by Simon Oxley in 2007. GitHub adopted it as a playful, memorable symbol that reflects the platform's creative and open-source community spirit.</li>
+<li>The <strong>GitHub Copilot icon</strong> uses a stylised pair of angle-bracket "wings" to represent an AI pair-programmer that flies alongside you as you code.</li>
+<ul>
+</div>
